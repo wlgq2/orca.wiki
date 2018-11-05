@@ -6,4 +6,4 @@ Welcome to the orca wiki!
 <br></br>
 <br>在example文件下提供以下例程：</br>
 <br></br>
-<br>API列表：</br>
+<br>API列表：https://github.com/wlgq2/orca/wiki/APIs</br>
