@@ -4,6 +4,6 @@ Welcome to the orca wiki!
 <br></br>
 <br>orca的网络部分依赖libuv并封装应用层缓存以解决TCP分包/残包。orca中没有客户端/服务器的概念，每一个进程都是一个EndPoint，EndPoint与EndPoint之间相互建立连接并通信。</br>
 <br></br>
-<br>在example文件下提供以下例程：https://github.com/wlgq2/orca/wiki/tutorial</br>
+<br>在example文件下提供以下例程：https://github.com/wlgq2/orca/tree/master/examples</br>
 <br></br>
 <br>API列表：https://github.com/wlgq2/orca/wiki/APIs</br>
